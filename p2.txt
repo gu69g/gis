@@ -1,0 +1,17 @@
+p2-------------------------------------
+
+Project → New Print Layout
+give name click ok
+------------------------------------
+add legend
+un tick auto update
+
+----------------------------------------------------------
+add scalebar 
+
+
+--------------------
+rairway station->properties->SVG maker->transport->metro.svg
+--------------------------------------
+
+proj->layout manager->layout->export img

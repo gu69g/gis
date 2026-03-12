@@ -1,0 +1,11 @@
+wps---p6-----
+Layer → Add Layer → vector layer->10_m admin.shp
+
+
+
+Project → Properties → CRS
+Change projection (e.g., EPSG:4326 to EPSG:3857)
+Observe map reprojection
+
+
+Layer → Add Layer → raster layer->minisc_gp

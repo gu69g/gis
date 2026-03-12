@@ -1,0 +1,20 @@
+browser->xyz tyle-> open street map
+-----------------------------
+Raster → Georeferencer or in Layer
+Open Taj Mahal satellite image
+Add 4–6 Ground Control Points
+Transformation type: Polynomial 1
+CRS: WGS84 (EPSG:4326)
+Start Georeferencing
+
+----------------------------------------------
+
+Layer → Add Raster Layer → Import elevation raster
+Raster → Extraction → Clip Raster by Extent (North India region)
+Raster → Analysis → Perform terrain analysis such as Slope, Aspect, and Hillshade
+
+-----------------------------
+Layer → Add Raster Layer → Import elevation raster
+Raster → Extraction → Clip Raster by Extent (North India region)
+Raster → Analysis → Hillshade
+Generate hillshade surface from extracted elevation raster

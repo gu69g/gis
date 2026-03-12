@@ -1,0 +1,32 @@
+attribute table->calculator->
+field name = garden_are
+type = decimal
+
+expression= $area
+
+
+-----------------------------------------------------
+attributetable->select feature using expression
+
+"garden_are"=maximum("garden_are")
+---------------------------------------------------
+
+railway intersect
+Vector → Research Tools → Select by Location
+---------------------------------------------------------
+
+Select features from: Railway_track
+Where the features: intersect
+By comparing with: Highway
+---------------------------------------------------------------
+
+railway dont intersect
+Vector Select features from: Railway_track
+Where the features: disjoind
+By comparing with: Highway→ Research Tools → Select by Location
+
+---------------------------------------------------------------------------
+res inside garden
+Select features from: Restaurant
+Where the features: are within
+By comparing with: Garden

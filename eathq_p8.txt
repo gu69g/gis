@@ -1,0 +1,16 @@
+
+add vector layer->tact
+-------------------------------
+Layer → Add Layer → Add Delimited Text Layer
+earth queck.csv
+
+-----------------------------------------
+Layer → Add Delimited Text Layer → Import sample.csv
+Layer Properties → Symbology → Categorized → Disaster field
+Set Tsunami symbol red and others black
+
+Attribute Table queries:
+1. "Deaths" = maximum("Deaths")
+2. "Disaster"='Tsunami' AND "Hours"=maximum("Hours")
+3. "Country"='India'
+4. "Disaster"='Tsunami' AND "Year" >=2000 AND "Year" <=2019
